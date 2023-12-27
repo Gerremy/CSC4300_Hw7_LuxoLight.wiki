@@ -7,5 +7,3 @@ Time spent on homework: 2 hrs
 Animation (description, implementation details): Used keyframes to make Luxo look up and down (to emulate a 'sigh') and then 'shake it's head' by adjusting the Luxo z-rotations and the Luxo y-rotations.
 
 What is the full URL for this homework?: https://gerremy.github.io/CSC4300_Hw7_LuxoLight/hw7.html
-
-Do you have any corrections to the instructions or suggestions to improve the homework?: Nope!
